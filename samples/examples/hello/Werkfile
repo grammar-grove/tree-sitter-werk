@@ -1,5 +1,0 @@
-default target = "hello"
-
-task hello {
-    info "Hello, World!"
-}

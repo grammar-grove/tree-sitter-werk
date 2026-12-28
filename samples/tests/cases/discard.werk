@@ -1,4 +1,0 @@
-let input = ["a.c", "b.cpp"]
-let result = input
-    | discard "%.c"
-    | assert-eq ["b.cpp"]
